@@ -1,1 +1,99 @@
-"# Mahesh-Salunke" 
+# ImpactGuru CRM – Assignment
+
+This project is a small CRM application built using Laravel.  
+It was created as part of the ImpactGuru internship assignment.  
+
+The idea was to understand how a real CRM works in a very basic way:
+- users login to the system
+- can manage customers
+- can record customer orders
+
+I kept the project minimal so that it remains easy to understand and review.
+
+---
+
+## Features implemented
+
+### ✔ Authentication
+- Register, login and logout using Laravel Breeze
+- Dashboard after successful login
+
+### ✔ Customer Module
+- Add, edit and delete customer records
+- Soft delete enabled (so deleted customers are not lost permanently)
+- Customer list is paginated
+- Export customer list to CSV
+
+### ✔ Order Module
+- Orders linked to customers
+- Add order form with amount, status etc.
+- Orders page showing all orders with pagination
+
+### ✔ Basic API (for reference/testing)
+Some basic routes for customers were added in `api.php`, so the data can be fetched using Postman.
+
+---
+
+## Technology used
+
+- Laravel (PHP framework)
+- Blade templates with Tailwind CSS (from Laravel Breeze)
+- MySQL database
+- Git + GitHub for version control
+
+---
+
+## How to run the project
+
+1. Clone this repository  
+
+git clone https://github.com/MaheshS1102/Impact_guru_assignment.git
+
+
+2. Install dependencies  
+composer install
+npm install && npm run dev
+
+
+3. Copy `.env.example` to `.env` and update database settings  
+
+4. Generate app key  
+php artisan key:generate
+
+
+
+5. Run migrations  
+php artisan migrate
+
+
+6. Start the app  
+php artisan serve
+
+
+---
+
+## Notes / Things learned
+
+During development I learned:
+- how migrations and controllers work together
+- resource routes for CRUD operations
+- handling relationships using Eloquent
+- how to export data to CSV in Laravel
+- handling soft deletes and pagination
+
+---
+
+## What can be added in the future
+
+If time permits, the following can be improved:
+- Role based permissions for admin/staff
+- Filters/search for customers and orders
+- Email notifications on new order
+- API protection using Sanctum
+
+---
+
+## Submitted by
+**Mahesh Salunke**  
+KJ Somaiya College of Engineering  
+December 2025
